@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地狱的女畜养殖场_暗黑克苏鲁养殖设施_女畜养殖场设定集</title>
+<meta name="description" content="地狱的女畜养殖场，暗黑克苏鲁风格养殖设施设定集，含女畜养殖场设施分区、饲育流程、管理层级与世界观档案，完整呈现地狱的女畜养殖场运营全貌。">
+<meta name="keywords" content="地狱的女畜养殖场,女畜养殖场,暗黑养殖设施,克苏鲁养殖场,女畜饲育,地狱养殖场设定">
+<meta name="theme-color" content="#2b0f1f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "地狱的女畜养殖场",
+  "alternateName": "女畜养殖场",
+  "description": "暗黑克苏鲁美学下的女畜养殖场设定与饲育体系档案。",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "slogan": "以秩序饲养深渊，以档案记录黑暗",
+  "foundingDate": "2026-12-03",
+  "areaServed": "全球",
+  "sameAs": ["https://example.com/archive"]
+}
+</script>
+<style>
+:root{
+  --brand:#b3254b;
+  --brand-2:#7a1633;
+  --brand-3:#e04a74;
+  --ink:#1a0f16;
+  --ink-2:#3d2530;
+  --muted:#6b5560;
+  --line:#e3d3da;
+  --bg:#f7f1f3;
+  --bg-2:#ffffff;
+  --accent:#c9a227;
+  --ok:#2f7d5b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(80,20,45,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,3.6vw,2.9rem);margin:0 0 .4em}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.5vw,1.3rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+section{padding:clamp(2.2rem,6vw,4.5rem) 0;scroll-margin-top:76px}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--brand);border:1px solid rgba(179,37,75,.35);border-radius:999px;
+  padding:.2rem .7rem;margin-bottom:.8rem;background:rgba(179,37,75,.06);
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.logo:focus-visible{outline:3px solid var(--brand-3);outline-offset:4px;border-radius:6px}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.nav-list{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:rgba(179,37,75,.09);color:var(--brand-2);text-decoration:none}
+.nav-list a[aria-current="true"]{background:rgba(179,37,75,.14);color:var(--brand-2);font-weight:700}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2b0f1f 0%,#52122f 55%,#7a1633 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 78% 22%,rgba(224,74,116,.35),transparent 58%),
+             radial-gradient(circle at 12% 88%,rgba(201,162,39,.22),transparent 55%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.hero p.lead{color:#f3dbe3;font-size:clamp(1rem,1.3vw,1.12rem);max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd6e2;outline-offset:3px}
+.btn-primary{background:linear-gradient(135deg,var(--brand-3),var(--brand));color:#fff;box-shadow:0 8px 22px rgba(224,74,116,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-outline{background:#fff;color:var(--brand-2);border-color:var(--line)}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(0,0,0,.4);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem;position:relative;z-index:1;
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:#fff}
+.stat span{font-size:.84rem;color:#e8c4cf}
+/* cards & grids */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(80,20,45,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(179,37,75,.35)}
+.card:focus-within{border-color:var(--brand)}
+.card h3{color:var(--brand-2)}
+.card p{color:var(--muted);margin-bottom:0;font-size:.96rem}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:rgba(179,37,75,.1);color:var(--brand-2);font-weight:800;margin-bottom:.7rem;
+}
+.card-img{border-radius:12px;overflow:hidden;margin:-1.3rem -1.3rem 1rem;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+/* feature list */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature-row.reverse .media{order:2}
+.media{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.media img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.check-list{list-style:none;margin:1rem 0 0;padding:0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:11px;height:11px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.chip.active{background:linear-gradient(135deg,var(--brand-3),var(--brand));color:#fff;border-color:transparent}
+.item{display:flex;flex-direction:column}
+.item .meta{
+  display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.9rem;
+  font-size:.8rem;color:var(--muted);
+}
+.badge{font-size:.76rem;padding:.12rem .6rem;border-radius:999px;background:rgba(179,37,75,.1);color:var(--brand-2)}
+.item-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-2)}
+.mini-btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.mini-btn.active{background:rgba(179,37,75,.12);border-color:var(--brand);color:var(--brand-2);font-weight:700}
+.mini-btn[aria-pressed="true"]{background:rgba(201,162,39,.18);border-color:var(--accent);color:#7a5c00}
+.no-result{display:none;text-align:center;color:var(--muted);padding:2rem 0}
+.no-result.show{display:block}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.9rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-2)}
+.timeline span{font-size:.84rem;color:var(--muted)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px}
+.faq-q .ico{color:var(--brand);transition:transform .22s;font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted)}
+.faq-a .inner{padding:0 1.1rem 1.1rem}
+.faq-item.open .faq-a{max-height:420px}
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2b0f1f,#6d1430);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#f0d3dc;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#e9c8d3}
+.cta-form input:focus{outline:3px solid #ffd6e2;outline-offset:2px}
+/* footer */
+.site-footer{background:#1a0f16;color:#e7d3da;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#e7d3da}
+.site-footer a:hover{color:#ffb9cc}
+.footer-links{list-style:none;margin:0;padding:0}
+.footer-links li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#b79aa5;
+}
+/* to top + toast */
+.to-top{
+  position:fixed;right:16px;bottom:16px;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:90;
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:1fr}
+  .feature-row.reverse .media{order:0}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem .8rem 1rem;display:none;
+    box-shadow:0 16px 30px rgba(80,20,45,.12);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+  .nav-list li:last-child a{border-bottom:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="logo-mark">畜</span>地狱的女畜养殖场</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">设施概览</a></li>
+        <li><a href="#zones">功能分区</a></li>
+        <li><a href="#process">饲育流程</a></li>
+        <li><a href="#archive">档案索引</a></li>
+        <li><a href="#ranking">圈舍评级</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Dark Facility Archive</span>
+        <h1 id="hero-title">地狱的女畜养殖场</h1>
+        <p class="lead">一座以秩序、档案与深渊美学构建的女畜养殖场。这里记录暗黑克苏鲁风格养殖设施的每一处分区、每一道流程与每一份标签，让地狱的女畜养殖场在设定层面保持可追溯、可索引、可复现。</p>
+        <div class="hero-tags">
+          <span>女畜养殖场</span>
+          <span>暗黑养殖设施</span>
+          <span>克苏鲁养殖场设定</span>
+          <span>饲育档案</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#archive">浏览档案索引</a>
+          <a class="btn btn-ghost" href="#process">查看看护流程</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="地狱的女畜养殖场夜间外景，暗红色雾气笼罩下的圈舍建筑群" loading="eager" decoding="async" width="1200" height="900">
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats" aria-label="设施概况数据">
+        <div class="stat"><b>14</b><span>已记录的功能分区</span></div>
+        <div class="stat"><b>6</b><span>层饲育工序</span></div>
+        <div class="stat"><b>238</b><span>条目化档案卷宗</span></div>
+        <div class="stat"><b>9</b><span>圈舍评级等级</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Facility Overview</span>
+        <h2 id="about-title">什么是地狱的女畜养殖场</h2>
+        <p>地狱的女畜养殖场并非单一建筑，而是一套完整的地下饲育体系：它由若干垂直叠合的圈舍群、饲育廊道、检疫隔间与档案中心组成，遵循严格的编号与标签制度。</p>
+      </div>
+
+      <div class="feature-row" style="margin-bottom:2.4rem">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=70" alt="女畜养殖场内部的拱形饲育廊道，墙面设有编号标牌与观察窗" loading="lazy" decoding="async" width="1000" height="688">
+        </div>
+        <div>
+          <h3>秩序先于黑暗</h3>
+          <p>在地狱的女畜养殖场内部，所有空间都服从同一套逻辑：先分区，再编号，再记录，最后评估。管理者相信，越是幽暗的环境，越需要清晰的档案边界；一处没有标签的圈舍，等同于一次失控。</p>
+          <ul class="check-list">
+            <li>每个圈舍拥有独立编号与稳定档案，不随批次改动而变更。</li>
+            <li>饲育廊道保持单向通行，避免记录与批次相互污染。</li>
+            <li>所有观察窗朝向统一，便于值守人员在同一角度完成核查。</li>
+            <li>档案中心与圈舍群分离，卷宗不进入饲育区域。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>地下垂直结构</h3>
+          <p>女畜养殖场主体向下延伸，多层圈舍在同一竖井中叠合，靠缓坡廊道连接。垂直结构让温控、通风与巡视形成闭合回路，也让记录员可以在一层之内完成多批次比对。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>标签化饲育</h3>
+          <p>标签是地狱的女畜养殖场最核心的管理语言。批次号、圈舍号、状态码三段式标签贴在每道隔门外，任何人进入前必须先读标签，再读记录。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>深渊美学</h3>
+          <p>克苏鲁养殖场设定的视觉语言以暗红、铁灰与雾蓝为主，装饰不追求华丽，而是让结构本身成为压迫感来源。走廊尽头的低照度灯带，是唯一的方向指引。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section id="zones" aria-labelledby="zones-title" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Zoning</span>
+        <h2 id="zones-title">女畜养殖场的功能分区</h2>
+        <p>一套成熟的女畜养殖场通常划分为六类基础分区，它们之间以闸门与记录点相连，任何跨区移动都必须留下记录痕迹。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场的检疫隔间，独立封闭小室与观察玻璃" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>检疫隔间</h3>
+          <p>新批次进入地狱的女畜养殖场后的第一站。隔间彼此独立，配备观察玻璃与单项记录表，完成基础状态登记后才允许转入常规圈舍。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场常规圈舍，整齐排列的编号隔门与巡视通道" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>常规圈舍</h3>
+          <p>养殖场最主要的空间单元。圈舍按编号顺序排列，门侧标牌记录批次与状态码，巡视通道保持洁净，便于每日两次的例行核查。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场的饲育廊道，缓坡通道与低照度灯带" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>饲育廊道</h3>
+          <p>连接各圈舍群的缓坡通道，是地狱的女畜养殖场内部唯一允许单向通行的动线。廊道宽度按批次流量设计，避免交叉与滞留。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场的档案中心，密集卷宗架与长条阅读桌" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>档案中心</h3>
+          <p>独立于饲育区之外。所有女畜养殖场记录在此归档、编目与交叉校验，任何评估结论都必须回溯到具体卷宗编号。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场的温控设备间，管路与仪表盘" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>温控设备间</h3>
+          <p>维持圈舍群恒定的温湿度区间。地狱的女畜养殖场采用分区独立供风，单区故障不会波及其他圈舍，这是设施稳定性的底层保障。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=70" alt="女畜养殖场的值守站，监控屏幕与交接记录板" loading="lazy" decoding="async" width="800" height="500"></div>
+          <h3>值守站</h3>
+          <p>看护人员的常驻节点。值守站只保留三件物品：交接记录板、状态码对照表与紧急闸门开关，其余一律不得带入。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Feeding Process</span>
+        <h2 id="process-title">六层饲育流程</h2>
+        <p>从入场登记到评级出档，地狱的女畜养殖场将饲育过程拆解为六个不可跳过的环节，每个环节都有对应的记录载体与责任人。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <b>第一层 · 入场登记</b>
+          <span>批次号与圈舍号在此确定，形成不可更改的初始档案。任何女畜养殖场条目都从这一行记录开始。</span>
+        </li>
+        <li>
+          <b>第二层 · 检疫观察</b>
+          <span>独立隔间内完成基础状态核查，确认无异常后转入常规圈舍。观察期记录单随批次终身保留。</span>
+        </li>
+        <li>
+          <b>第三层 · 圈舍安置</b>
+          <span>按编号顺序安置，门侧标牌同步更新状态码。地狱的女畜养殖场要求搬入当日完成首次巡检记录。</span>
+        </li>
+        <li>
+          <b>第四层 · 日常饲育</b>
+          <span>固定节律的饲育与清洁，每日两次巡查、一次状态复核。巡视通道与记录板形成闭环。</span>
+        </li>
+        <li>
+          <b>第五层 · 中期评估</b>
+          <span>依据状态稳定性、配合度与记录完整度三项指标给出阶段性评级，评级结果进入档案中心归档。</span>
+        </li>
+        <li>
+          <b>第六层 · 出档与评级</b>
+          <span>完成全部流程后生成终评卷宗，标注稳定等级与去向建议。女畜养殖场景设定在此处闭合。</span>
+        </li>
+      </ol>
+
+      <div class="grid grid-3" style="margin-top:2.2rem">
+        <article class="card">
+          <h3>记录载体</h3>
+          <p>每道隔门外的金属标牌与档案中心的纸质卷宗互为备份，电子条目仅作索引，不作为唯一依据。</p>
+        </article>
+        <article class="card">
+          <h3>责任划分</h3>
+          <p>登记员、看护员、评估员三方互不兼任。地狱的女畜养殖场认为，职责分离是防止记录失真的唯一方法。</p>
+        </article>
+        <article class="card">
+          <h3>异常回溯</h3>
+          <p>任一环节发现异常，须在当日记录中标注异常码，并回溯至最近一次完整巡检节点，逐条比对。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="archive" aria-labelledby="archive-title" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Archive Index</span>
+        <h2 id="archive-title">女畜养殖场档案索引</h2>
+        <p>以下条目按类别归并，支持按标签筛选，并可直接标记收藏状态。每一条目均对应地狱的女畜养殖场内部的一份实体卷宗。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="档案标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="zone" aria-pressed="false">分区</button>
+        <button class="chip" data-filter="rule" aria-pressed="false">规约</button>
+        <button class="chip" data-filter="eval" aria-pressed="false">评估</button>
+        <button class="chip" data-filter="story" aria-pressed="false">记载</button>
+      </div>
+
+      <div class="grid grid-3" id="archiveGrid">
+        <article class="card item" data-tag="zone">
+          <h3>圈舍门侧标牌规格</h3>
+          <p>标牌为三段式结构：批次号、圈舍号、状态码。地狱的女畜养殖场规定，标牌字体高度不得小于两厘米，保证三米外可读。</p>
+          <div class="meta"><span class="badge">分区</span><span>卷宗 Z-014</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="12">♡ <span class="cnt">12</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="zone">
+          <h3>饲育廊道单向通行规程</h3>
+          <p>廊道内禁止逆行、禁止停留超过设定时长。女畜养殖场在廊道两端设记录点，形成可核查的单向动线。</p>
+          <div class="meta"><span class="badge">分区</span><span>卷宗 Z-021</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="9">♡ <span class="cnt">9</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="rule">
+          <h3>编号不可变更原则</h3>
+          <p>一旦编号写入档案，任何情况不得更改或重复使用。地狱的女畜养殖场将此视为整套秩序的地基。</p>
+          <div class="meta"><span class="badge">规约</span><span>卷宗 R-003</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="17">♡ <span class="cnt">17</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="rule">
+          <h3>值守站三物原则</h3>
+          <p>值守站仅允许保留交接记录板、状态码对照表与紧急闸门开关。女畜养殖场的看护人员以此维持高度专注。</p>
+          <div class="meta"><span class="badge">规约</span><span>卷宗 R-009</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="6">♡ <span class="cnt">6</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="eval">
+          <h3>三项评估指标</h3>
+          <p>状态稳定性、配合度、记录完整度共同决定评级。地狱的女畜养殖场的评估表不允许留空项，空项等同于记录失格。</p>
+          <div class="meta"><span class="badge">评估</span><span>卷宗 E-027</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="14">♡ <span class="cnt">14</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="eval">
+          <h3>评级复核机制</h3>
+          <p>评级结果先入暂存档，经二次比对后转入正式档案。女畜养殖场的复核周期为七日，超期须重新提请。</p>
+          <div class="meta"><span class="badge">评估</span><span>卷宗 E-031</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="8">♡ <span class="cnt">8</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="story">
+          <h3>雾蓝层的低照度灯带</h3>
+          <p>雾蓝层是地狱的女畜养殖场最深的一层，灯带沿拱形廊道顶侧延伸，只在巡视时段点亮。</p>
+          <div class="meta"><span class="badge">记载</span><span>卷宗 S-052</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="21">♡ <span class="cnt">21</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="story">
+          <h3>档案中心的阅读桌</h3>
+          <p>长条形阅读桌两侧各设十二席位，桌面只允许放置卷宗与铅笔。女畜养殖场的记录员在此完成交叉校验。</p>
+          <div class="meta"><span class="badge">记载</span><span>卷宗 S-058</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="11">♡ <span class="cnt">11</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tag="zone">
+          <h3>温控分区独立供风</h3>
+          <p>地狱的女畜养殖场每个圈舍群拥有独立风道，局部检修不影响其余分区运行。</p>
+          <div class="meta"><span class="badge">分区</span><span>卷宗 Z-036</span></div>
+          <div class="item-actions">
+            <button class="mini-btn like" data-like="5">♡ <span class="cnt">5</span></button>
+            <button class="mini-btn save" aria-pressed="false">★ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有符合条件的档案条目，请更换标签后重试。</p>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="ranking-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pen Rating</span>
+        <h2 id="ranking-title">圈舍评级与状态码对照</h2>
+        <p>地狱的女畜养殖场采用九级评级体系，评级既反映圈舍状态，也对应不同的巡视频次与记录密度。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>Ⅰ 级 · 静默</h3>
+          <p>记录完整、状态稳定，巡视频次最低。女畜养殖场中这类圈舍通常靠近档案中心一侧。</p>
+        </article>
+        <article class="card">
+          <h3>Ⅲ 级 · 稳态</h3>
+          <p>常规评级，适用于绝大多数圈舍。状态码与每日记录保持一一对应。</p>
+        </article>
+        <article class="card">
+          <h3>Ⅴ 级 · 观察</h3>
+          <p>需要加密巡检。地狱的女畜养殖场要求每批次增加一次状态复核。</p>
+        </article>
+        <article class="card">
+          <h3>Ⅶ 级 · 限行</h3>
+          <p>廊道通行受限，记录由双人签署。此级别圈舍不得参与交叉比对。</p>
+        </article>
+      </div>
+
+      <p style="margin-top:1.4rem;color:var(--muted)">Ⅱ、Ⅳ、Ⅵ、Ⅷ、Ⅸ 级为过渡级别，用于标识评级复核期间的状态。评级变动当日，门侧标牌与档案卷宗须同步更新，这是地狱的女畜养殖场最严格的一条执行细则。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Facility News</span>
+        <h2 id="news-title">养殖场动态</h2>
+        <p>关于地狱的女畜养殖场的设施维护、档案更新与流程修订，都会在此留档。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card item">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="女畜养殖场饲育廊道的检修作业现场" loading="lazy" decoding="async" width="900" height="560"></div>
+          <h3>雾蓝层廊道完成灯带更换</h3>
+          <p>本次更换覆盖全部十二段拱形廊道，采用同规格低照度灯带，照明角度较原方案收窄，减少对观察窗的干扰。地狱的女畜养殖场管理部门确认，更换期间巡视记录未出现中断。</p>
+          <div class="meta"><span class="badge">设施维护</span><span>2026-11-28</span></div>
+          <div class="item-actions">
+            <button class="mini-btn copy" data-copy="地狱的女畜养殖场-雾蓝层廊道灯带更换公告">🔗 复制链接</button>
+            <button class="mini-btn share" data-share="雾蓝层廊道灯带更换公告">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="card item">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70" alt="女畜养殖场档案中心的卷宗整理现场" loading="lazy" decoding="async" width="900" height="560"></div>
+          <h3>档案中心完成第三季度编目</h3>
+          <p>本季度新增条目四十一份，涉及圈舍标牌、评估复核与异常回溯三类内容。女畜养殖场档案组同步更新了索引卡，旧编号保持不变。</p>
+          <div class="meta"><span class="badge">档案更新</span><span>2026-10-16</span></div>
+          <div class="item-actions">
+            <button class="mini-btn copy" data-copy="地狱的女畜养殖场-档案中心第三季度编目公告">🔗 复制链接</button>
+            <button class="mini-btn share" data-share="档案中心第三季度编目公告">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="card item">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=900&q=70" alt="女畜养殖场温控设备间的管道检修" loading="lazy" decoding="async" width="900" height="560"></div>
+          <h3>温控设备间新增独立风道</h3>
+          <p>地狱的女畜养殖场在南侧圈舍群增设一条独立风道，与原有系统并联。新增风道可在单区检修时维持其余圈舍的温湿度曲线稳定。</p>
+          <div class="meta"><span class="badge">设施维护</span><span>2026-09-22</span></div>
+          <div class="item-actions">
+            <button class="mini-btn copy" data-copy="地狱的女畜养殖场-温控设备间新增独立风道公告">🔗 复制链接</button>
+            <button class="mini-btn share" data-share="温控设备间新增独立风道公告">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="card item">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="女畜养殖场检疫隔间的内部空间" loading="lazy" decoding="async" width="900" height="560"></div>
+          <h3>检疫隔间观察玻璃升级</h3>
+          <p>升级后的观察玻璃降低了反光，便于值守人员在不进入隔间的情况下完成状态核查。女畜养殖场方面表示，此项改动不改变原有记录流程。</p>
+          <div class="meta"><span class="badge">流程修订</span><span>2026-08-30</span></div>
+          <div class="item-actions">
+            <button class="mini-btn copy" data-copy="地狱的女畜养殖场-检疫隔间观察玻璃升级公告">🔗 复制链接</button>
+            <button class="mini-btn share" data-share="检疫隔间观察玻璃升级公告">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于地狱的女畜养殖场设定与档案体系的常见问题，按要点展开。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">地狱的女畜养殖场的核心设计理念是什么？<span class="ico">＋</span></button>
+          <div class="faq-a"><div class="inner">核心是「秩序先于黑暗」。设定中的一切压抑感都来自结构与规则，而非无序混乱。女畜养殖场通过编号、标牌与记录点，让每一个空间都可被定位、被核查、被回溯。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么采用三段式标牌？<span class="ico">＋</span></button>
+          <div class="faq-a"><div class="inner">批次号、圈舍号、状态码三段式结构让信息在一眼之内完成分层。地狱的女畜养殖场的看护人员只需要读标牌，就能判断该圈舍当前处于哪个流程节点。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女畜养殖场的评级如何影响巡视？<span class="ico">＋</span></button>
+          <div class="faq-a"><div class="inner">评级越高，巡视频次越低；评级出现过渡值时，巡检加密并增加双人签署。女畜养殖场将巡视频次与评级绑定，使管理动作可预测、可统计。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">档案中心为什么不设在饲育区内部？<span class="ico">＋</span></button>
+          <div class="faq-a"><div class="inner">地狱的女畜养殖场认为，记录必须与现场保持物理隔离，才能避免记录被现场状态裹挟。档案中心独立成区，卷宗只在核验时借出，当日归还。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这套设定可以延伸出哪些内容？<span class="ico">＋</span></button>
+          <div class="faq-a"><div class="inner">可以延伸出圈舍平面图、值守交接表、状态码对照卡、评级记录单等一整套附属设定。克苏鲁养殖场设定的美学语言也可继续细化到照明、标识与材质层面。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#ffd6e2;border-color:rgba(255,214,226,.5);background:rgba(255,255,255,.08)">Subscribe</span>
+          <h2 id="cta-title">订阅档案更新提示</h2>
+          <p>留下邮箱，我们会在女畜养殖场新增卷宗、评级修订或设施维护公告发布时发送一封简短通知。地狱的女畜养殖场只发送与设定相关的内容。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" name="email" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>地狱的女畜养殖场</h3>
+        <p>暗黑克苏鲁风格的女畜养殖场设定与饲育体系档案。以编号、标牌与卷宗为骨架，记录每一处圈舍、每一道流程与每一次评估。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">设施概览</a></li>
+          <li><a href="#zones">功能分区</a></li>
+          <li><a href="#process">饲育流程</a></li>
+          <li><a href="#archive">档案索引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关设定</h3>
+        <ul class="footer-links">
+          <li><a href="#ranking">圈舍评级</a></li>
+          <li><a href="#news">养殖场动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 地狱的女畜养殖场 · 女畜养殖场设定档案</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var grid = document.getElementById('archiveGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.item'));
+  var noResult = document.getElementById('noResult');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-pressed','true');
+    var f = btn.getAttribute('data-filter');
+    var visible = 0;
+    items.forEach(function(it){
+      var show = (f === 'all') || (it.getAttribute('data-tag') === f);
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var cnt = btn.querySelector('.cnt');
+    var base = parseInt(btn.getAttribute('data-like'), 10);
+    var liked = btn.classList.toggle('active');
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    cnt.textContent = liked ? base + 1 : base;
+    showToast(liked ? '已点赞，感谢你的关注' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.save');
+    if(!btn) return;
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    btn.classList.toggle('active', !on);
+    btn.textContent = on ? '★ 收藏' : '☆ 已收藏';
+    showToast(on ? '已取消收藏' : '已加入收藏夹');
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy');
+    if(!btn) return;
+    var text = btn.getAttribute('data-copy') || location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.share');
+    if(!btn) return;
+    var title = btn.getAttribute('data-share') || '地狱的女畜养殖场';
+    if(navigator.share){
+      navigator.share({title:title, text:title, url:location.href}).catch(function(){
+        showToast('已准备分享：' + title);
+      });
+    } else {
+      showToast('已准备分享：' + title);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，档案更新将发送至 ' + v);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
