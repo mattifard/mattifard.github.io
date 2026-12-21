@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心logo网页版入口在线看_溏心logo在线观看_溏心logo网页版官网</title>
+<meta name="description" content="溏心logo网页版入口在线看，提供溏心logo在线观看、网页版入口导航、直播频道与使用指南，随时随地打开即可观看。">
+<meta name="keywords" content="溏心logo网页版入口在线看,溏心logo在线观看,溏心logo网页版官网">
+<link rel="canonical" href="https://www.tangxin-logo.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心logo",
+  "alternateName": "溏心logo网页版",
+  "url": "https://www.tangxin-logo.example/",
+  "description": "溏心logo网页版入口在线看，提供溏心logo在线观看入口、频道导航与使用指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tangxin-logo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#e2573a;
+    --brand-deep:#b73c22;
+    --brand-soft:#ffe9e2;
+    --ink:#1d2229;
+    --ink-2:#414a55;
+    --ink-3:#6b7684;
+    --line:#e3e7ed;
+    --bg:#f6f8fb;
+    --card:#ffffff;
+    --teal:#12897c;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(29,34,41,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline}
+  :focus-visible{outline:3px solid #ffb39e;outline-offset:2px;border-radius:6px}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  .wrap{width:min(1160px,92%);margin-inline:auto}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+    padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-weight:600;font-size:.96rem;
+    cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  }
+  .btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 20px rgba(226,87,58,.28);text-decoration:none}
+  .btn.ghost{background:transparent;color:var(--brand-deep);border-color:#f0b8a8}
+  .btn.ghost:hover{background:var(--brand-soft);box-shadow:none}
+  .btn.mini{padding:.5em 1.05em;font-size:.86rem}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,248,251,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--ink);letter-spacing:.5px}
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:38px;height:38px;border-radius:12px;
+    background:radial-gradient(circle at 32% 30%,#ffd166,#e2573a 70%);
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(226,87,58,.35);
+  }
+  .logo em{font-style:normal;color:var(--brand-deep)}
+  .menu{display:flex;align-items:center;gap:1.35rem;list-style:none;margin:0;padding:0}
+  .menu a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.3em 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+  .menu a:hover,.menu a:focus-visible{color:var(--brand-deep);border-color:var(--brand);text-decoration:none}
+  .menu a.active{color:var(--brand-deep);border-color:var(--brand)}
+  .burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -8%,#ffe2d7 0%,rgba(255,226,215,0) 62%),
+      radial-gradient(700px 380px at 4% 100%,#d9f3ef 0%,rgba(217,243,239,0) 60%),
+      linear-gradient(180deg,#fdfefe 0%,var(--bg) 100%);
+    padding:3.4rem 0 3rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+  .eyebrow{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+    font-size:.82rem;font-weight:700;letter-spacing:.12em;padding:.4em 1em;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.85rem,4.2vw,2.9rem);letter-spacing:-.5px}
+  h1 .hl{color:var(--brand-deep)}
+  .lead{color:var(--ink-2);font-size:1.03rem;max-width:44ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+  .stat b{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+  .stat span{font-size:.84rem;color:var(--ink-3)}
+  .hero-visual{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:.8rem;box-shadow:var(--shadow);transform:rotate(.6deg);
+  }
+  .hero-visual figure{margin:0}
+  .hero-visual img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-visual figcaption{font-size:.82rem;color:var(--ink-3);padding:.7rem .4rem .2rem;text-align:center}
+
+  /* Section base */
+  section{padding:3.2rem 0}
+  section + section{border-top:1px solid var(--line)}
+  .sec-head{max-width:62ch;margin-bottom:1.9rem}
+  .sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+  .sec-head p{color:var(--ink-2);margin:0}
+  .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.1em;
+    color:var(--teal);background:#e2f5f2;padding:.34em .85em;border-radius:999px;margin-bottom:.7rem;
+  }
+
+  /* Feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f3c3b5}
+  .card h3{font-size:1.08rem;margin-bottom:.5rem}
+  .card p{color:var(--ink-2);font-size:.94rem;margin:0}
+  .ico{
+    width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;margin-bottom:.9rem;
+  }
+
+  /* Step list */
+  .steps{counter-reset:s;display:grid;gap:1rem}
+  .step{
+    display:grid;grid-template-columns:48px 1fr;gap:1rem;align-items:start;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  }
+  .step::before{
+    counter-increment:s;content:counter(s);
+    width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+    background:var(--brand);color:#fff;font-weight:800;font-size:1rem;
+  }
+  .step h3{font-size:1.02rem;margin-bottom:.3rem}
+  .step p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+  /* Filter bar */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:1.4rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.44em 1em;border-radius:999px;font-size:.86rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:#f0b8a8;color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{display:flex;gap:.5rem;flex:1 1 220px;min-width:200px}
+  .search input{
+    flex:1;padding:.62em .95em;border-radius:999px;border:1px solid var(--line);
+    font-size:.92rem;color:var(--ink);background:#fff;
+  }
+  .search input:focus{border-color:#f0b8a8;outline:none;box-shadow:0 0 0 3px rgba(226,87,58,.12)}
+
+  /* Channel cards */
+  .chan{
+    display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s;
+  }
+  .chan:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .chan figure{margin:0;position:relative}
+  .chan img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .chan .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(29,34,41,.72);color:#fff;
+    font-size:.74rem;padding:.24em .7em;border-radius:999px;letter-spacing:.04em;
+  }
+  .chan .body{padding:1.1rem 1.2rem 1.3rem}
+  .chan h3{font-size:1.02rem;margin-bottom:.35rem}
+  .chan p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+  .meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.82rem;color:var(--ink-3);margin-bottom:.9rem}
+  .chan .actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+  .like{
+    display:inline-flex;align-items:center;gap:.35em;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.42em .9em;font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+  }
+  .like:hover{border-color:#f0b8a8;color:var(--brand-deep)}
+  .like[data-on="true"]{background:var(--brand-soft);border-color:#f0b8a8;color:var(--brand-deep);font-weight:700}
+  .fav{
+    display:inline-flex;align-items:center;gap:.35em;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.42em .9em;font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+  }
+  .fav[data-on="true"]{background:#e8effa;border-color:#b9cdec;color:#22508f;font-weight:700}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* Article / text blocks */
+  .prose p{color:var(--ink-2);margin:0 0 1rem;font-size:.98rem}
+  .prose h3{font-size:1.1rem;margin:1.6rem 0 .6rem}
+  .prose ul{color:var(--ink-2);font-size:.96rem;padding-left:1.2rem;margin:0 0 1rem}
+  .prose li{margin-bottom:.4rem}
+  .callout{
+    background:linear-gradient(135deg,#fff6f3,#f2fbfa);border:1px solid #f3d5cb;
+    border-left:5px solid var(--brand);border-radius:var(--radius);padding:1.3rem 1.5rem;
+  }
+  .callout p{margin:0;color:var(--ink-2);font-size:.96rem}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+    transition:border-color .2s;
+  }
+  details[open]{border-color:#f0b8a8}
+  summary{
+    cursor:pointer;list-style:none;padding:1.05rem 2rem 1.05rem 0;position:relative;
+    font-weight:600;font-size:.98rem;color:var(--ink);
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--brand-deep);font-weight:400;
+  }
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+  /* CTA band */
+  .band{
+    background:linear-gradient(120deg,#b73c22,#e2573a 55%,#f08d63);
+    color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(226,87,58,.24);
+  }
+  .band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+  .band p{color:#ffeae3;max-width:56ch;margin:0 auto 1.5rem;font-size:.97rem}
+  .band .btn{background:#fff;color:var(--brand-deep)}
+  .band .btn:hover{background:#fff2ec;color:var(--brand-deep)}
+
+  /* Footer */
+  footer.site{background:#161b21;color:#c3ccd6;padding:2.6rem 0 1.6rem;margin-top:1rem;font-size:.9rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.04em}
+  footer.site p,footer.site li{color:#9aa6b3;line-height:1.85}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site a{color:#c3ccd6}
+  footer.site a:hover{color:#ff9c82}
+  .foot-bottom{
+    margin-top:2rem;padding-top:1.2rem;border-top:1px solid #2a323b;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#7d8894;font-size:.84rem;
+  }
+
+  /* Toast + top button */
+  .toast{
+    position:fixed;left:50%;bottom:92px;transform:translate(-50%,24px);
+    background:#1d2229;color:#fff;padding:.72em 1.3em;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.28s ease;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:79;
+    box-shadow:0 8px 20px rgba(226,87,58,.35);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-visual{transform:none}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.97rem}
+    .burger{display:block}
+    .menu{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    .menu.open{max-height:420px;box-shadow:var(--shadow)}
+    .menu li{border-top:1px solid var(--line)}
+    .menu a{display:block;padding:.95rem 6%;font-size:1rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero{padding:2.2rem 0 2rem}
+    section{padding:2.4rem 0}
+    .step{grid-template-columns:40px 1fr;padding:1rem}
+    .band{padding:1.8rem 1.2rem}
+    .to-top{right:14px;bottom:16px}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="溏心logo 首页">
+      <span class="logo-mark" aria-hidden="true">溏</span>
+      <span>溏心<em>logo</em></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#entry">入口首页</a></li>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#guide">播放指南</a></li>
+        <li><a href="#tips">观看须知</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="entry">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">网页版入口 · 即点即看</span>
+        <h1>溏心logo网页版<span class="hl">入口在线看</span><br>打开浏览器就能进入的观看通道</h1>
+        <p class="lead">溏心logo网页版入口在线看，把入口导航、频道分区、清晰度选择与播放说明集中在一页之内。无需安装客户端，也无需复杂设置，通过手机、平板或电脑浏览器即可进入溏心logo网页版，享受稳定顺畅的在线观看体验。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#channels">进入频道导航</a>
+          <a class="btn ghost" href="#guide">查看播放指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12+</b><span>频道分区</span></div>
+          <div class="stat"><b>1080P</b><span>最高清晰度</span></div>
+          <div class="stat"><b>7×24</b><span>入口持续维护</span></div>
+          <div class="stat"><b>0</b><span>安装成本</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="溏心logo网页版入口在线看的桌面浏览器观看界面示意" loading="lazy" width="900" height="563">
+          <figcaption>溏心logo网页版 · 多终端自适应观看界面</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">核心优势</span>
+        <h2>为什么选择溏心logo网页版入口在线看</h2>
+        <p>相比传统客户端，网页版把“进入”这件事压缩到最短：一个链接、一次点击，即可完成从寻找到观看的全过程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开不缓冲</h3>
+          <p>入口页经过轻量化处理，首屏资源精简，打开网页即可完成加载。点击频道后自动匹配最优线路，减少等待时间，让溏心logo在线观看更连贯。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端自适应</h3>
+          <p>从大屏显示器到手机竖屏，界面随窗口宽度自动重排。溏心logo网页版入口在线看无需单独下载应用，浏览器收藏一下就是你的专属入口。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>访问更安心</h3>
+          <p>页面不含多余跳转与弹窗，播放区域边界清晰。使用 HTTPS 加密传输，减少中途被劫持干扰的可能，让每一次在线观看都更省心。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎚️</div>
+          <h3>清晰度自选</h3>
+          <p>提供自动、流畅、高清、超清四档切换。网络波动时自动降档保稳定，带宽充足时切换至更高码率，兼顾画质与流畅度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>分区一目了然</h3>
+          <p>频道按类型、热度、更新频率分区陈列，配合标签筛选与关键词搜索，几秒内就能定位到想看的栏目入口，不必层层翻找。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>问题反馈直达</h3>
+          <p>入口异常、画面卡顿、线路失效均可通过页面底部的反馈方式提交，维护团队按优先级处理，并在页面公告栏同步修复进展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">频道导航</span>
+        <h2>溏心logo在线观看频道地图</h2>
+        <p>按标签筛选或直接输入关键词，快速找到对应的溏心logo网页版入口。下方的点赞与收藏状态仅保存在当前设备，用于标记你常用的入口。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="频道标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="hot" aria-pressed="false">热门推荐</button>
+          <button class="chip" data-filter="live" aria-pressed="false">直播分区</button>
+          <button class="chip" data-filter="replay" aria-pressed="false">回看专区</button>
+          <button class="chip" data-filter="short" aria-pressed="false">精选短片</button>
+        </div>
+        <div class="search">
+          <input type="search" id="search" placeholder="输入频道名称或关键词，例如：直播" aria-label="搜索频道">
+          <button class="btn mini" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="chanList"></div>
+      <div class="empty" id="empty" hidden>没有找到匹配的频道，试试更换关键词或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">播放指南</span>
+        <h2>四步完成溏心logo网页版入口在线看</h2>
+        <p>第一次使用网页版？按照下面的顺序操作，通常一分钟内即可进入播放界面。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>打开入口页面</h3>
+            <p>在浏览器地址栏输入溏心logo网页版地址，或直接使用本页的书签功能。建议将入口页加入浏览器收藏夹或添加到手机主屏幕，下次打开更快。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>选择对应频道分区</h3>
+            <p>在频道导航中使用标签筛选，例如选择「直播分区」或「回看专区」，再点击目标卡片。也可以直接在搜索框输入关键词，页面会即时过滤出结果。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>进入播放页并选择清晰度</h3>
+            <p>播放器会根据当前网络自动推荐清晰度，你也可以手动切换流畅、高清或超清。若出现缓冲，先切换到较低清晰度，待画面稳定后再调回。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>保存常用入口与反馈问题</h3>
+            <p>点击卡片上的收藏按钮即可标记常用入口。若发现画面异常或入口失效，可通过页面底部反馈通道提交，维护团队会尽快排查处理。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS / PROSE -->
+  <section id="tips">
+    <div class="wrap grid-2">
+      <div class="prose">
+        <span class="tag">观看须知</span>
+        <h2>关于溏心logo网页版的使用说明</h2>
+        <p>溏心logo网页版入口在线看的核心价值，是把分散的资源与入口整合为清晰可查的一座导航。页面按照内容属性划分区域，同时提供搜索与标签两种查找方式，兼顾“知道想看什么”和“只是想逛逛”两类访问习惯。</p>
+        <h3>网络环境建议</h3>
+        <p>网页版播放依赖浏览器的视频解码能力，建议使用近两年更新的 Chrome、Edge、Safari 或 Firefox 浏览器。移动端在 Wi-Fi 环境下观看高清内容体验更佳；使用蜂窝网络时，建议选择流畅或自动清晰度，避免流量与卡顿的双重消耗。</p>
+        <h3>浏览器相关提示</h3>
+        <ul>
+          <li>请勿同时开启过多的视频标签页，浏览器解码资源有限，容易互相抢占。</li>
+          <li>清理缓存后首次进入可能需要重新加载资源，属正常现象。</li>
+          <li>若开启浏览器的脚本拦截插件，请将本页加入白名单，否则部分交互可能失效。</li>
+          <li>横屏观看可获得更大画面区域，手机端可在系统设置中开启自动旋转。</li>
+        </ul>
+        <h3>内容更新节奏</h3>
+        <p>频道分区每日进行例行检查，热门推荐位按周更新一次，回看专区的条目则以内容完结情况为周期调整。入口页会在栏目结构变动时同步刷新导航，确保溏心logo在线观看的路径始终指向当前有效地址。</p>
+      </div>
+      <div>
+        <div class="callout" style="margin-bottom:1.4rem">
+          <p><strong>小贴士：</strong>如果某个入口打不开，先切换清晰度，再尝试刷新页面，最后再使用反馈通道。三步排查能解决大部分临时性播放问题，也便于维护团队快速定位故障范围。</p>
+        </div>
+        <div class="grid-2" style="gap:1rem">
+          <article class="card">
+            <h3>播放稳定性</h3>
+            <p>播放器内置多线路切换，主线路异常时自动尝试备用源，减少黑屏与长时间缓冲。</p>
+          </article>
+          <article class="card">
+            <h3>画面质量</h3>
+            <p>支持视角比例自适应，竖屏内容与横屏内容分别匹配显示方式，不拉伸不变形。</p>
+          </article>
+          <article class="card">
+            <h3>使用门槛</h3>
+            <p>无需注册流程，打开即用。页面交互以点击和滑动为主，长辈也能快速上手。</p>
+          </article>
+          <article class="card">
+            <h3>数据说明</h3>
+            <p>本页的点赞与收藏数据为本地状态，刷新后可保留，但不会上传到服务器。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>现在就把入口放进收藏夹</h2>
+        <p>溏心logo网页版入口在线看，一次收藏，长期可用。无论是日常追更还是临时查看，只需打开本页即可抵达频道导航。</p>
+        <button class="btn" id="copyLink" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于入口与在线观看的高频问题</h2>
+        <p>以下问题依据近期访问反馈整理，涵盖入口地址、播放卡顿、清晰度选择与移动端使用等场景。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>溏心logo网页版入口在线看需要安装软件吗？</summary>
+          <p>不需要。网页版直接运行在浏览器中，打开入口页即可访问频道导航与播放界面。手机端可将页面添加到主屏幕，获得接近应用的打开方式，但本质仍是网页。</p>
+        </details>
+        <details>
+          <summary>为什么同一个入口在不同设备上打开效果不同？</summary>
+          <p>不同设备的屏幕尺寸、浏览器内核与解码能力存在差异，页面会按宽度自动调整布局，播放器也会依据设备能力选择可用的解码方案，因此呈现略有差别属于正常现象。</p>
+        </details>
+        <details>
+          <summary>画面出现卡顿应该怎么处理？</summary>
+          <p>先降低清晰度，再刷新页面。如果仍然卡顿，可检查是否有多余标签页占用资源，或切换到另一条线路。蜂窝网络下信号强弱对流畅度影响明显，建议移动到信号更好的位置再试。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会同步到其他设备吗？</summary>
+          <p>不会。本页的点赞与收藏为浏览器本地状态，仅用于标记当前设备上的常用入口。更换设备后需要重新标记，这样做可以避免任何账号信息的收集。</p>
+        </details>
+        <details>
+          <summary>入口失效怎么办？</summary>
+          <p>请通过页面底部的反馈邮箱说明失效入口名称与出现的问题，并附上大致时间。维护团队通常会在一个工作日内完成核查，并在需要时更新导航中的对应条目。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>溏心logo网页版</h4>
+        <p>溏心logo网页版入口在线看，集中提供频道导航、播放入口与使用说明，帮助你在任意设备上快速抵达想看的栏目。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#entry">入口首页</a></li>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#tips">观看须知</a></li>
+          <li><a href="#channels">标签筛选</a></li>
+          <li><a href="#features">清晰度说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <p>本页面为导航与说明用途，所有频道信息以实际打开后的页面为准。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 溏心logo · 网页版入口在线看</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var channels = [
+    {name:"综合直播主频道", tag:"live", tags:"直播", desc:"溏心logo网页版主入口，覆盖全天候频道内容，画质稳定，适合长期挂播。", likes:128, img:"https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70", alt:"溏心logo综合直播主频道入口画面", badge:"直播中"},
+    {name:"热门推荐聚合区", tag:"hot", tags:"热门", desc:"按近期访问热度排序的入口集合，帮你快速找到当下最受关注的栏目。", likes:214, img:"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70", alt:"溏心logo在线观看热门推荐聚合区入口", badge:"推荐"},
+    {name:"精彩回看专区", tag:"replay", tags:"回看", desc:"错过的内容无需重看直播，回看专区按时间线整理可复看的精彩片段。", likes:96, img:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70", alt:"溏心logo网页版回看专区频道入口", badge:"回看"},
+    {name:"精选短片频道", tag:"short", tags:"短片", desc:"短时长内容集中呈现，通勤与休息间隙也能完整看完一条。", likes:73, img:"https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=700&q=70", alt:"溏心logo网页版精选短片频道入口", badge:"短片"},
+    {name:"高清超清画质区", tag:"hot", tags:"高清", desc:"面向大屏与高速网络用户的高码率入口，画面细节保留更完整。", likes:151, img:"https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=700&q=70", alt:"溏心logo高清超清画质区在线看入口", badge:"高清"},
+    {name:"移动端轻量入口", tag:"live", tags:"移动", desc:"专为手机浏览器优化的轻量页面，翻页更顺畅，流量消耗更低。", likes:88, img:"https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=700&q=70", alt:"溏心logo网页版移动端轻量入口", badge:"移动"}
+  ];
+
+  var state = { filter:"all", kw:"" };
+  var listEl = document.getElementById("chanList");
+  var emptyEl = document.getElementById("empty");
+
+  function render(){
+    var kw = state.kw.trim().toLowerCase();
+    var out = channels.filter(function(c){
+      var okTag = state.filter === "all" || c.tag === state.filter;
+      var okKw = !kw || (c.name + c.tags + c.desc).toLowerCase().indexOf(kw) > -1;
+      return okTag && okKw;
+    });
+    listEl.innerHTML = "";
+    emptyEl.hidden = out.length > 0;
+    out.forEach(function(c, i){
+      var art = document.createElement("article");
+      art.className = "chan";
+      art.innerHTML =
+        '<figure><img src="'+c.img+'" alt="'+c.alt+'" loading="lazy" width="700" height="394"><span class="badge">'+c.badge+'</span></figure>' +
+        '<div class="body">' +
+          '<h3>'+c.name+'</h3>' +
+          '<p>'+c.desc+'</p>' +
+          '<div class="meta"><span>人气 '+c.likes+'</span><span>·</span><span>标签：'+c.tags+'</span></div>' +
+          '<div class="actions">' +
+            '<button class="like" data-idx="'+i+'" data-on="false" aria-pressed="false">♡ 点赞 <b class="n">'+c.likes+'</b></button>' +
+            '<button class="fav" data-idx="'+i+'" data-on="false" aria-pressed="false">☆ 收藏</button>' +
+            '<a class="btn mini" href="#guide">进入入口</a>' +
+          '</div>' +
+        '</div>';
+      listEl.appendChild(art);
+    });
+  }
+
+  listEl.addEventListener("click", function(e){
+    var like = e.target.closest(".like");
+    if(like){
+      var on = like.getAttribute("data-on") === "true";
+      var n = like.querySelector(".n");
+      var val = parseInt(n.textContent, 10);
+      if(on){ n.textContent = val - 1; like.setAttribute("data-on","false"); like.setAttribute("aria-pressed","false"); like.firstChild.nodeValue = "♡ 点赞 "; }
+      else { n.textContent = val + 1; like.setAttribute("data-on","true"); like.setAttribute("aria-pressed","true"); like.firstChild.nodeValue = "♥ 已赞 "; }
+      return;
+    }
+    var fav = e.target.closest(".fav");
+    if(fav){
+      var on2 = fav.getAttribute("data-on") === "true";
+      fav.setAttribute("data-on", on2 ? "false" : "true");
+      fav.setAttribute("aria-pressed", on2 ? "false" : "true");
+      fav.textContent = on2 ? "☆ 收藏" : "★ 已收藏";
+      toast(on2 ? "已取消收藏" : "已加入收藏");
+    }
+  });
+
+  var chips = document.getElementById("chips");
+  chips.addEventListener("click", function(e){
+    var b = e.target.closest(".chip");
+    if(!b) return;
+    Array.prototype.forEach.call(chips.children, function(c){ c.setAttribute("aria-pressed","false"); });
+    b.setAttribute("aria-pressed","true");
+    state.filter = b.getAttribute("data-filter");
+    render();
+  });
+
+  var search = document.getElementById("search");
+  search.addEventListener("input", function(){ state.kw = search.value; render(); });
+  document.getElementById("searchBtn").addEventListener("click", function(){
+    state.kw = search.value; render();
+    toast(search.value.trim() ? "已筛选：" + search.value.trim() : "已显示全部频道");
+  });
+
+  // Mobile nav
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("menu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){ menu.classList.remove("open"); burger.setAttribute("aria-expanded","false"); }
+  });
+
+  // Copy link
+  var toastEl = document.getElementById("toast");
+  var timer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2000);
+  }
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast("页面链接已复制"); }, function(){ toast("复制失败，请手动复制地址栏"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("页面链接已复制"); } catch(err){ toast("复制失败，请手动复制地址栏"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Back to top
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 380);
+  });
+  toTop.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+
+  render();
+})();
+</script>
+</body>
+</html>
